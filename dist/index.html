@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Google Login + Three.js Sheet Data</title>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script type="module" crossorigin src="/assets/index-CHvCc8kG.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-rwNYWZB0.css">
+</head>
+
+<body>
+
+    <div id="loginSection">
+        <h2>Login to Load Data</h2>
+        <div id="g_id_onload" data-client_id="706734413834-40sa01kobj13feimcb5deleo7nk47l52.apps.googleusercontent.com"
+            data-callback="handleCredentialResponse">
+        </div>
+        <div class="g_id_signin" data-type="standard"></div>
+    </div>
+
+    <div id="container"></div>
+    <button id="logoutBtn">Logout</button>
+
+    <div id="menu">
+        <button id="grid">GRID</button>
+        <button id="sphere">SPHERE</button>
+        <button id="helix">HELIX</button>
+        <button id="table">TABLE</button>
+    </div>
+
+</body>
+
+</html>
